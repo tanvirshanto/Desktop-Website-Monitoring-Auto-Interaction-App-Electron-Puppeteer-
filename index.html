@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Config Editor</title>
+</head>
+<body>
+  <h2>Config Editor</h2>
+
+  <label>URL:</label>
+  <input type="text" id="url" /><br/><br/>
+
+  <label>Trigger Selector:</label>
+  <input type="text" id="triggerSelector" /><br/><br/>
+
+  <label>Trigger Text:</label>
+  <input type="text" id="triggerText" /><br/><br/>
+
+  <label>Button Selector:</label>
+  <input type="text" id="buttonSelector" /><br/><br/>
+
+  <label>Check Interval (ms):</label>
+  <input type="number" id="checkInterval" /><br/><br/>
+
+  <label>Headless:</label>
+  <input type="checkbox" id="headless" /><br/><br/>
+
+  <button id="saveBtn">Save Config</button>
+  <p id="status"></p>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "name": "website-monitor",
+  "version": "1.0.0",
+  "description": "Windows website monitoring tool with auto-click",
+  "author": "Your Name <your-email@example.com>",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "dependencies": {
+    "puppeteer": "^22.0.0"
+  },
+  "devDependencies": {
+    "electron": "^41.0.2",
+    "electron-builder": "^26.8.1"
+  },
+  "build": {
+    "appId": "com.yourname.website-monitor",
+    "win": {
+      "target": "nsis"
+    },
+      "files": [
+    "**/*",
+    "!config.json"
+  ]
+  }
+}

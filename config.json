@@ -1,0 +1,8 @@
+{
+  "url": "https://apex4u.com/product/apex-gift-voucher-tk-20000-gv-20000-2",
+  "checkInterval": 5000,
+  "triggerSelector": "button.circle",
+  "triggerText": "Add To Cart",
+  "buttonSelector": "button.circle",
+  "headless": false
+}
